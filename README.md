@@ -31,13 +31,13 @@ The project focuses on clean visual design, responsive layouts, accessible inter
 
 ## Live Website
 
-**Live Demo:** [YOUR VERCEL LINK]
+**Live Demo:** [\[YOUR VERCEL LINK\]](https://cloudexify-web-p3-ahsenbilal.vercel.app/)
 
 ---
 
 ## GitHub Repository
 
-**Repository:** `cloudexify-web-p3-yourname`
+**Repository:** `CloudExify-Project-3`
 
 ---
 
@@ -348,3 +348,29 @@ CloudExify-Project-3/
 |   └── aureliadentalogo.png
 │
 └── README.md
+
+# Screenshots
+
+## Desktop
+
+![Aurelia Dental Desktop Screenshot](screenshots/desktop.png)
+
+---
+
+## Mobile
+
+![Aurelia Dental Mobile Screenshot](screenshots/mobile.png)
+
+---
+
+# Final Submission Message
+
+**Project ID:** `CX-INT-2026-GEN-0208`  
+**Project:** Web Project 3 — Done  
+
+---
+
+## 🔗 Quick Links
+
+* 💻 **GitHub Repository:** [ahsenbilal19/CloudExify-Project-3](https://github.com/ahsenbilal19/CloudExify-Project-3)
+* 🚀 **Live Demo:** [cloudexify-project-2.vercel.app](https://cloudexify-web-p3-ahsenbilal.vercel.app/)

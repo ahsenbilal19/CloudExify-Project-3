@@ -746,17 +746,22 @@ p {
 }
 
 .doctor-image {
-    height: 480px;
+    height: 700px;
     overflow: hidden;
+    /* Keeps container aspect ratio consistent on smaller screens */
+    width: 100%; 
+    display: flex;
+    align-items: flex-start;
 }
 
 .doctor-image img {
     width: 100%;
     height: 100%;
-
     object-fit: cover;
-
+    /* FIX: Pin the focal point to the top center so the face isn't cut off */
+    object-position: top center; 
     transition: transform 0.7s ease;
+    transform-origin: top center;
 }
 
 .doctor-card:hover .doctor-image img {
@@ -814,18 +819,14 @@ p {
 
 .before-after {
     position: relative;
-
     width: 100%;
     max-width: 1000px;
-
-    height: 560px;
-
+    /* FIX: Use aspect-ratio matching your base images (approx 4:3 or 16:9) */
+    /* If you prefer a fixed height, keep height: 560px, but object-position must match */
+    height: 700px; 
     margin: 0 auto;
-
     overflow: hidden;
-
     background: #151518;
-
     user-select: none;
     touch-action: none;
 }
@@ -833,42 +834,29 @@ p {
 .before-after > .after-image {
     position: absolute;
     inset: 0;
-
     width: 100%;
     height: 100%;
-
     object-fit: cover;
+    /* FIX: Force precise center alignment */
+    object-position: center; 
 }
 
-/*
-   FIX: the wrapper now always spans the FULL container (100%) and the
-   before-image is sized to 100% of that wrapper (not 100vw). The reveal
-   is done with clip-path instead of shrinking the wrapper's width.
-   Previously the before-image used width:100vw which only lines up with
-   the after-image when the container itself is exactly the viewport
-   width — on a centered, max-width:1000px container (i.e. on every
-   normal desktop and most mobile layouts) this made the before/after
-   slices misaligned as you dragged the handle.
-*/
 .before-image-wrapper {
     position: absolute;
     inset: 0;
-
     width: 100%;
     height: 100%;
-
     overflow: hidden;
-
     z-index: 2;
-
     clip-path: inset(0 50% 0 0);
 }
 
 .before-image {
     width: 100%;
     height: 100%;
-
     object-fit: cover;
+    /* FIX: Match exact alignment with the after image */
+    object-position: center; 
 }
 
 .result-label {
